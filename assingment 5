@@ -1,0 +1,35 @@
+-- Create Table
+CREATE TABLE students (
+    student_id INT PRIMARY KEY,
+    student_name VARCHAR(50),
+    age INT,
+    city VARCHAR(50)
+);
+
+-- Insert Data
+INSERT INTO students (student_id, student_name, age, city)
+VALUES
+(1, 'Arun', 20, 'Chennai'),
+(2, 'Priya', 21, 'Trichy'),
+(3, 'Rahul', 22, 'Madurai'),
+(4, 'Meena', 20, 'Coimbatore');
+
+-- SELECT using WHERE
+SELECT * FROM students
+WHERE city = 'Chennai';
+
+-- UPDATE using WHERE
+UPDATE students
+SET age = 23
+WHERE student_id = 3;
+
+-- Check updated data
+SELECT * FROM students;
+
+-- DELETE using WHERE
+DELETE FROM students
+WHERE student_id = 2;
+
+-- Check remaining data
+SELECT * FROM students;
+
